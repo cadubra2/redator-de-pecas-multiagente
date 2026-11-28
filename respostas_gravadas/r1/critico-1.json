@@ -1,0 +1,18 @@
+{
+ "veredito": "CORRIGIR",
+ "resumo": "A voz está encorpada, mas a estratégia e a repetição pesam.",
+ "correcoes": [
+  {
+   "trecho": "O Impetrante prestou o concurso público da Prefeitura Municipal de Parnaíba",
+   "o_que_fazer": "abrir os fatos pela queixa principal (2º lugar, seis temporários) e pelo pedido"
+  },
+  {
+   "trecho": "Portanto, as contratações confirmam a necessidade do serviço",
+   "o_que_fazer": "trocar o fecho genérico pela consequência própria do tópico"
+  },
+  {
+   "trecho": "## 3.2 Da ilegalidade das contratações temporárias",
+   "o_que_fazer": "fundir com o 3.1, que chega à mesma tese pelo mesmo caminho"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# O modo simulado, o verificador e os testes usam só a biblioteca padrão do Python (3.10+).
+# Instale apenas o que for usar:
+openai          # LLM_PROVEDOR=openai
+anthropic       # LLM_PROVEDOR=anthropic
+python-docx     # opcional: o verificar.py também lê .docx

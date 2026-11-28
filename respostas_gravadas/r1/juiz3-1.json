@@ -1,0 +1,41 @@
+{
+ "nota": 83.0,
+ "criterios": {
+  "A": 18.0,
+  "B": 17.0,
+  "C": 10.5,
+  "D": 14.5,
+  "E": 7.5,
+  "F": 13.0,
+  "G": 2.5
+ },
+ "pontos_fortes": [
+  "tempestividade antecipada"
+ ],
+ "defeitos": [
+  {
+   "criterio": "C",
+   "trecho": "O Impetrante prestou o concurso público da Prefeitura Municipal de Parnaíba regido pelo Edital nº 02/2024",
+   "problema": "os fatos começam pelo edital, e não pela queixa",
+   "correcao": "reordenar a abertura dos fatos"
+  },
+  {
+   "criterio": "G",
+   "trecho": "contratou seis professores temporários de Matemática do Ensino Fundamental II",
+   "problema": "o número de temporários aparece em quase todos os parágrafos",
+   "correcao": "remeter ao tópico 3.1"
+  },
+  {
+   "criterio": "C",
+   "trecho": "Da ilegalidade das contratações temporárias",
+   "problema": "tópicos sobrepostos",
+   "correcao": "fundir o 3.2 no 3.1"
+  },
+  {
+   "criterio": "B",
+   "trecho": "O risco de ineficácia da medida também é concreto",
+   "problema": "a liminar não fala da reversibilidade",
+   "correcao": "acrescentar uma frase sobre a reversibilidade"
+  }
+ ]
+}

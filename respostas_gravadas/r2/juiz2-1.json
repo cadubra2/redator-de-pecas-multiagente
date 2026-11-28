@@ -1,0 +1,78 @@
+{
+ "nota": 87.0,
+ "criterios": {
+  "A": 18.0,
+  "B": 17.0,
+  "C": 12.5,
+  "D": 13.5,
+  "E": 8.0,
+  "F": 13.5,
+  "G": 4.0
+ },
+ "pontos_fortes": [
+  "fatos com direção",
+  "tempestividade bem antecipada"
+ ],
+ "defeitos": [
+  {
+   "criterio": "C",
+   "trecho": "Como a relação desses cargos está em poder do Município, o Impetrante requer a sua exibição",
+   "problema": "pedido de exibição sem a recusa que o art. 6º, § 1º, exige",
+   "correcao": "fundir o pedido na notificação"
+  },
+  {
+   "criterio": "B",
+   "trecho": "Ao contratar professores de Matemática por prazo prorrogável, a Administração revelou necessidade permanente",
+   "problema": "salto lógico de 'prazo prorrogável' para 'necessidade permanente'",
+   "correcao": "mostrar a necessidade pelo número de contratações e pela duração"
+  },
+  {
+   "criterio": "F",
+   "trecho": "depois do início dos contratos temporários",
+   "problema": "inferência que a fonte não sustenta",
+   "correcao": "retirar a oração ou marcar [[ CONFIRMAR ]]"
+  },
+  {
+   "criterio": "E",
+   "trecho": "precedente real do STJ, omitido na versão pública",
+   "problema": "referência incompleta e marca CONFIRMAR na linha da citação",
+   "correcao": "completar UF, turma e DJe"
+  },
+  {
+   "criterio": "B",
+   "trecho": "a nomeação tardia por decisão judicial não gera pagamento retroativo",
+   "problema": "concede à parte contrária uma tese contra o cliente",
+   "correcao": "trocar pelo dano concreto do desemprego"
+  },
+  {
+   "criterio": "D",
+   "trecho": "a ordem de exibição, pelas autoridades coatoras, da relação dos cargos efetivos vagos",
+   "problema": "o pedido avulso quebra a ordem dos pedidos do rito",
+   "correcao": "mover para dentro da notificação"
+  },
+  {
+   "criterio": "G",
+   "trecho": "as seis contratações impõem a nomeação do Impetrante, primeiro da lista de espera",
+   "problema": "repete o número e a posição",
+   "correcao": "fechar só com a consequência"
+  },
+  {
+   "criterio": "A",
+   "trecho": "O precedente ter saído de ação de obrigação de fazer",
+   "problema": "frase truncada e defensiva",
+   "correcao": "reescrever de forma afirmativa"
+  },
+  {
+   "criterio": "A",
+   "trecho": "Assim, demonstradas as contratações",
+   "problema": "'Assim' como conectivo falso",
+   "correcao": "trocar o conectivo"
+  },
+  {
+   "criterio": "E",
+   "trecho": "[[ JURISPRUDÊNCIA: precedente real do tribunal estadual, omitido na versão pública ]]",
+   "problema": "referência do TJPI sem DJe",
+   "correcao": "completar o DJe"
+  }
+ ]
+}

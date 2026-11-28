@@ -1,0 +1,18 @@
+# saídas do loop (versões, notas e placares de cada execução)
+execucoes/
+
+# segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# documentos gerados
+*.docx
+*.pdf

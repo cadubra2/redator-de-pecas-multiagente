@@ -1,0 +1,24 @@
+CASO FICTÍCIO PARA TESTE (nenhum dado é real)
+
+Cliente: HELENA MARQUES DUARTE, brasileira, viúva, aposentada, 78 anos, CPF 000.222.333-44, residente na Avenida dos Ipês, 1.250, apto. 302, Bairro Jardim Primavera, Cidade Exemplo-UF, CEP 00000-000, e-mail helena.duarte@exemplo.com. Representada pela filha e curadora, BEATRIZ MARQUES DUARTE (termo de curatela – doc. 02).
+
+Plano: Saúde Exemplo Operadora de Planos Ltda., CNPJ 00.111.222/0001-33, plano individual "Essencial Plus", contratado em 2009 (carteirinha nº 0001234 – doc. 03). Mensalidades em dia (comprovantes dos últimos 12 meses – doc. 04).
+
+Quadro clínico:
+- Em 20/08/2026 a cliente sofreu AVC isquêmico e ficou internada no Hospital Exemplo até 18/09/2026.
+- Recebeu alta com sequelas: hemiplegia à direita, disfagia (alimentação por sonda nasoenteral) e risco alto de broncoaspiração.
+- O neurologista assistente, Dr. Paulo Henrique Matos (CRM-UF 0000), prescreveu em 18/09/2026 internação domiciliar (home care) por 90 dias, com enfermagem 24 horas, fisioterapia motora e respiratória diária e fonoaudiologia 3 vezes por semana (relatório médico – doc. 05). O relatório diz que, sem esse suporte, a paciente precisaria continuar internada.
+
+Negativa:
+- Em 22/09/2026 a operadora negou o home care por e-mail (doc. 06), dizendo que "o contrato não prevê cobertura de atendimento domiciliar" (cláusula 12.4 – doc. 03).
+- A mesma operadora custeou a internação hospitalar de 20/08 a 18/09/2026 sem questionamento.
+- A família está pagando particular uma técnica de enfermagem desde 19/09/2026: R$ 4.800,00 por mês (recibos – doc. 07). Já gastou R$ 4.800,00 (setembro) + R$ 4.800,00 (outubro).
+
+Pedido da cliente: que o plano custeie o home care como prescrito e devolva o que a família pagou. Quer liminar porque a paciente corre risco de broncoaspiração e a família não consegue manter o custo.
+
+Rito: procedimento comum, com tutela de urgência (art. 300 do CPC). Juízo: Vara Cível da Comarca de Cidade Exemplo-UF.
+Gratuidade: sim, declaração de hipossuficiência (doc. 08). Procuração doc. 01.
+Prioridade de tramitação: idosa com mais de 60 anos (art. 1.048, I, do CPC).
+Valor da causa: R$ [[ CONFIRMAR: soma do reembolso e de 12 meses do home care ]].
+
+Jurisprudência: não temos nenhuma separada ainda.

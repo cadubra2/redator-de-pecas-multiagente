@@ -1,0 +1,41 @@
+{
+ "nota": 80.0,
+ "criterios": {
+  "A": 17.0,
+  "B": 17.0,
+  "C": 9.5,
+  "D": 14.0,
+  "E": 7.0,
+  "F": 13.0,
+  "G": 2.5
+ },
+ "pontos_fortes": [
+  "pedidos do rito completos"
+ ],
+ "defeitos": [
+  {
+   "criterio": "C",
+   "trecho": "O Impetrante prestou o concurso público da Prefeitura Municipal de Parnaíba",
+   "problema": "narrativa cronológica: a queixa só aparece no terceiro parágrafo",
+   "correcao": "abrir pela queixa e pelo pedido"
+  },
+  {
+   "criterio": "C",
+   "trecho": "3.2 Da ilegalidade das contratações temporárias",
+   "problema": "o 3.2 repete a tese do 3.1 com o mesmo fundamento",
+   "correcao": "fundir os dois tópicos"
+  },
+  {
+   "criterio": "A",
+   "trecho": "Portanto, as contratações confirmam a necessidade do serviço",
+   "problema": "fecho genérico repetido",
+   "correcao": "dizer a consequência própria do tópico"
+  },
+  {
+   "criterio": "E",
+   "trecho": "julgado em 24/03/2015) [[ CONFIRMAR: turma e data do DJe ]]",
+   "problema": "referências de julgado incompletas",
+   "correcao": "completar turma e DJe"
+  }
+ ]
+}

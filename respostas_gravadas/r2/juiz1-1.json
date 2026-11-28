@@ -1,0 +1,85 @@
+{
+ "nota": 85.0,
+ "criterios": {
+  "A": 17.5,
+  "B": 17.0,
+  "C": 12.5,
+  "D": 14.0,
+  "E": 7.5,
+  "F": 12.5,
+  "G": 4.0
+ },
+ "pontos_fortes": [
+  "tópico 3.1 abre pela tese",
+  "contraste com o precedente bem aplicado",
+  "pedido em degraus"
+ ],
+ "defeitos": [
+  {
+   "criterio": "F",
+   "trecho": "Em 10/03/2026, depois do início dos contratos temporários, o Impetrante protocolou",
+   "problema": "fato deduzido: a fonte só diz 'março de 2026' para o início dos temporários",
+   "correcao": "retirar 'depois do início dos contratos temporários' e marcar [[ CONFIRMAR ]]"
+  },
+  {
+   "criterio": "B",
+   "trecho": "uma vez que a nomeação tardia por decisão judicial não gera pagamento retroativo do período",
+   "problema": "tese de direito afirmada sem precedente, que pode virar contra o cliente",
+   "correcao": "apoiar a urgência no desemprego do Impetrante e deixar [[ JURISPRUDÊNCIA ]]"
+  },
+  {
+   "criterio": "C",
+   "trecho": "para determinar às autoridades coatoras que nomeiem e deem posse ao Impetrante",
+   "problema": "não enfrenta a vedação de liminar com efeito financeiro",
+   "correcao": "acrescentar um parágrafo sobre o art. 7º, § 2º, da Lei 12.016/2009"
+  },
+  {
+   "criterio": "C",
+   "trecho": "o Impetrante requer a sua exibição (art. 6º, § 1º, da Lei 12.016/2009)",
+   "problema": "exibição apoiada no art. 6º, § 1º, que supõe uma recusa que não existe",
+   "correcao": "pedir a relação dos cargos junto com as informações"
+  },
+  {
+   "criterio": "E",
+   "trecho": "[[ JURISPRUDÊNCIA: precedente real do STJ, omitido na versão pública ]]",
+   "problema": "referência do STJ incompleta: faltam UF e DJe, e a turma é duvidosa",
+   "correcao": "completar a referência no inteiro teor"
+  },
+  {
+   "criterio": "E",
+   "trecho": "Assim, demonstradas as contratações por atos publicados pela própria Administração, cabe ao Município provar",
+   "problema": "atrito com o 'demonstrada de forma cabal pelo candidato' do Tema 784",
+   "correcao": "ligar a demonstração cabal aos atos publicados pela Administração"
+  },
+  {
+   "criterio": "A",
+   "trecho": "O precedente ter saído de ação de obrigação de fazer não altera a conclusão",
+   "problema": "frase defensiva, com infinitivo pessoal como sujeito",
+   "correcao": "'Embora proferida em ação de obrigação de fazer, a conclusão vale para o MS, porque...'"
+  },
+  {
+   "criterio": "A",
+   "trecho": "A contratação temporária, por sua vez, só se admite para necessidade temporária",
+   "problema": "parágrafo com três ideias",
+   "correcao": "dividir o parágrafo"
+  },
+  {
+   "criterio": "F",
+   "trecho": "como narrado, nenhuma lei municipal declarou situação excepcional que a justifique",
+   "problema": "inexistência da lei reafirmada sem a marca",
+   "correcao": "'como narrado nos fatos, não há lei municipal...'"
+  },
+  {
+   "criterio": "G",
+   "trecho": "e as seis contratações impõem a nomeação do Impetrante, primeiro da lista de espera",
+   "problema": "o fecho repete a posição e o número já decididos",
+   "correcao": "'Estão presentes os requisitos do Tema 784, e a nomeação é devida.'"
+  },
+  {
+   "criterio": "A",
+   "trecho": "enquanto o Impetrante aguarda a nomeação",
+   "problema": "redundância com 'durante a validade do certame'",
+   "correcao": "cortar a oração"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "nota": 81.5,
+ "criterios": {
+  "A": 17.5,
+  "B": 16.5,
+  "C": 10.0,
+  "D": 14.5,
+  "E": 7.5,
+  "F": 13.0,
+  "G": 2.5
+ },
+ "pontos_fortes": [
+  "parágrafos encorpados e ligados por conectivos"
+ ],
+ "defeitos": [
+  {
+   "criterio": "C",
+   "trecho": "O Impetrante prestou o concurso público da Prefeitura Municipal de Parnaíba regido pelo Edital nº 02/2024",
+   "problema": "os fatos não abrem pela queixa principal nem pelo que se pede",
+   "correcao": "abrir pelo 2º lugar, pelos seis temporários e pelo pedido de nomeação"
+  },
+  {
+   "criterio": "G",
+   "trecho": "seis professores temporários de Matemática do Ensino Fundamental II",
+   "problema": "o fato decisivo se repete em quase todo parágrafo",
+   "correcao": "narrar nos fatos, decidir no 3.1 e só remeter nos demais"
+  },
+  {
+   "criterio": "A",
+   "trecho": "Portanto, as contratações confirmam a necessidade do serviço e o direito do Impetrante à nomeação.",
+   "problema": "'Portanto,' fecha os três subtópicos com a mesma conclusão",
+   "correcao": "fechar cada tópico com a consequência própria dele"
+  },
+  {
+   "criterio": "B",
+   "trecho": "não há notícia de lei municipal que declare situação de excepcional interesse público",
+   "problema": "'não há notícia' é ressalva",
+   "correcao": "afirmar a inexistência com [[ CONFIRMAR ]]"
+  }
+ ]
+}

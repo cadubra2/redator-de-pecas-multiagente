@@ -1,0 +1,19 @@
+{
+ "caso": "MS de preterição em concurso de professor (fictício)",
+ "meta": 95,
+ "fases": [
+  {"fase": 1, "avaliacao": "1 juiz COM memória (o mesmo agente julgou todas as rodadas)",
+   "rodadas": [{"versao": "v0", "notas": [81.5]}, {"versao": "v1", "notas": [93.5]}, {"versao": "v2", "notas": [94.5]},
+               {"versao": "v3", "notas": [99.5]}, {"versao": "v4", "notas": [99.5]}],
+   "desfecho": "meta atingida duas vezes seguidas (99,5)"},
+  {"fase": 2, "avaliacao": "1 juiz cego, trocado por um agente novo a cada rodada",
+   "rodadas": [{"versao": "v4", "notas": [82.0]}, {"versao": "v5", "notas": [89.75]}, {"versao": "v6", "notas": [89.0]},
+               {"versao": "v7", "notas": [86.5]}, {"versao": "v8", "notas": [90.0]}, {"versao": "v9", "notas": [92.0]}],
+   "desfecho": "a mesma v4 que tinha 99,5 caiu para 82; sem meta depois de 5 rodadas"},
+  {"fase": 3, "avaliacao": "3 juízes cegos independentes, média; polimento com a lista de consenso",
+   "rodadas": [{"versao": "v9", "notas": [85.0, 87.0, 89.5]}, {"versao": "v10", "notas": [87.0, 84.5, 87.0]},
+               {"versao": "v11", "notas": [86.5, 83.0, 83.5]}, {"versao": "v12", "notas": [84.5, 86.5, 82.0]},
+               {"versao": "v13", "notas": [88.0, 86.0, 85.5]}, {"versao": "v14", "notas": [84.5, 82.25, 85.5]}],
+   "desfecho": "a v9 (média 87,2) seguiu como melhor versão; nenhum polimento a superou com folga"}
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "nota": 89.5,
+ "criterios": {
+  "A": 18.5,
+  "B": 18.0,
+  "C": 12.5,
+  "D": 14.5,
+  "E": 7.5,
+  "F": 14.0,
+  "G": 4.5
+ },
+ "pontos_fortes": [
+  "forma limpa",
+  "pedidos do rito completos",
+  "liminar remete ao 3.1 sem repetir"
+ ],
+ "defeitos": [
+  {
+   "criterio": "C",
+   "trecho": "o Impetrante requer a sua exibição (art. 6º, § 1º, da Lei 12.016/2009)",
+   "problema": "o requisito da vaga depende de um pedido cuja base legal a própria peça põe em dúvida",
+   "correcao": "pedir a relação junto com as informações"
+  },
+  {
+   "criterio": "E",
+   "trecho": "[[ JURISPRUDÊNCIA: precedente real do STJ, omitido na versão pública ]]",
+   "problema": "turma suspeita e faltam UF e DJe",
+   "correcao": "conferir no inteiro teor"
+  },
+  {
+   "criterio": "B",
+   "trecho": "uma vez que a nomeação tardia por decisão judicial não gera pagamento retroativo do período",
+   "problema": "o perigo da demora se apoia numa tese sem precedente",
+   "correcao": "apoiar no desemprego e nas funções ocupadas por temporários"
+  },
+  {
+   "criterio": "B",
+   "trecho": "cabe ao Município provar a excepcionalidade de cada uma",
+   "problema": "a tensão com o ônus 'cabal' do Tema 784 não é enfrentada às claras",
+   "correcao": "ligar a demonstração cabal aos atos publicados"
+  },
+  {
+   "criterio": "F",
+   "trecho": "Em 10/03/2026, depois do início dos contratos temporários, o Impetrante protocolou",
+   "problema": "inferência que a fonte não sustenta",
+   "correcao": "marcar [[ CONFIRMAR ]]"
+  },
+  {
+   "criterio": "B",
+   "trecho": "a Administração revelou necessidade permanente de professores dessa disciplina",
+   "problema": "salto de 'prorrogável' para 'permanente'",
+   "correcao": "explicar a necessidade pelas seis contratações por 12 meses"
+  },
+  {
+   "criterio": "A",
+   "trecho": "O precedente ter saído de ação de obrigação de fazer não altera a conclusão",
+   "problema": "frase truncada",
+   "correcao": "reescrever de forma afirmativa"
+  },
+  {
+   "criterio": "E",
+   "trecho": "O surgimento de novas vagas ou a abertura de novo concurso",
+   "problema": "a chamada não anuncia a hipótese da vaga cortada com '(...)'",
+   "correcao": "ajustar a chamada"
+  },
+  {
+   "criterio": "D",
+   "trecho": "a ordem de exibição, pelas autoridades coatoras",
+   "problema": "quebra a ordem dos pedidos do rito",
+   "correcao": "fundir na notificação"
+  },
+  {
+   "criterio": "G",
+   "trecho": "primeiro da lista de espera",
+   "problema": "a posição aparece três vezes",
+   "correcao": "cortar a repetição"
+  },
+  {
+   "criterio": "A",
+   "trecho": "O fundamento relevante exigido pelo art. 7º, III, da Lei 12.016/2009 está demonstrado no tópico 3.1.",
+   "problema": "a liminar abre com uma frase solta de remissão",
+   "correcao": "ligar a remissão ao risco"
+  },
+  {
+   "criterio": "G",
+   "trecho": "como fixou o TJPI no precedente transcrito",
+   "problema": "o ônus fixado pelo TJPI é dito duas vezes",
+   "correcao": "dizer uma vez só"
+  }
+ ]
+}
